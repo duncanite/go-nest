@@ -1,0 +1,9 @@
+description: "Design research for a Go module for Google Nest thermostats and Nest Protect alarms: what the devices offer and the ways into them. Nothing is built yet."
+topics:
+  - go
+  - golang
+  - google-nest
+  - home-automation
+  - nest
+  - smart-home
+  - thermostat
